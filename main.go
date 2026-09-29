@@ -4,12 +4,11 @@ import (
 	"fmt"
 	"os"
 
-	"portman/cmd"
+	"github.com/DemonAcolyte/portman/cmd"
 )
 
 func main() {
 	if err := cmd.Execute(); err != nil {
-
 		fmt.Fprintln(os.Stderr, err)
 		os.Exit(1)
 	}

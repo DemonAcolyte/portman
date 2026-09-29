@@ -1,6 +1,6 @@
 package process
 
-import "portman/pkg/models"
+import "github.com/DemonAcolyte/portman/pkg/models"
 
 // Interface
 type Manager interface {
